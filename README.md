@@ -2,6 +2,14 @@
 
 AI-powered desktop IDE that uses agents to build software projects. Point it at an idea, and VibeX writes the code, sets up the database, runs the dev server, and previews the result — all from one window.
 
+### Build web apps
+
+![VibeX building a web app — agent writes code, live preview on the right](images/web.png)
+
+### Build mobile apps
+
+![VibeX building a mobile app — agent codes while Expo preview runs on device](images/mobile.png)
+
 ## Features
 
 - **AI Agent Loop** — Uses Claude Agent SDK and OpenAI Codex SDK to go from prompt to working code

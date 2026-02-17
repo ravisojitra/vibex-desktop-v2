@@ -15,7 +15,6 @@ import { productGrowthAgent } from './product-growth'
 import { debuggerAgent } from './debugger'
 import { securityAnalystAgent } from './security-analyst'
 import * as fs from "fs"
-import { productManagerAgent } from './product-manager'
 // Re-export analyzer for convenience
 export { analyzeRequest, type AnalysisResult } from './project-analyzer'
 
@@ -610,7 +609,6 @@ export default function HomeScreen() {
         },
         agents: {
           backend: selectedBackendAgent,
-          'product-manager': productManagerAgent,
           // designer: designerAgent,
           // 'product-growth': productGrowthAgent,
           // debugger: debuggerAgent,
@@ -690,7 +688,6 @@ export default function HomeScreen() {
           backend: selectedBackendAgent,
           designer: designerAgent,
           'product-growth': productGrowthAgent,
-          "product-manager": productManagerAgent,
           debugger: debuggerAgent,
           'security-analyst': securityAnalystAgent
         }
